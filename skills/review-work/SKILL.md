@@ -39,6 +39,18 @@ bound on how often it runs, belongs to that reviewer.
   accepted decisions they touch, the area's out-of-scope section, and the
   traceability matrix for what else the changed code is claimed to satisfy.
 
+## A project gate
+
+Where the project has one command that runs its checks and writes a short
+summary (its companion skill names both):
+
+- Review only a tip that command has passed. Check its record of the pass
+  against the tip; if they differ, send the change back with that one line.
+- Read the summary, not the logs. Ask for one failure in full only when a
+  finding needs it.
+- Do not report what the command already proved, and do not re-run a suite
+  it ran. Run a test only to prove a finding.
+
 ## Board review
 
 Reviewing a UI change against its boards:
