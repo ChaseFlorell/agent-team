@@ -376,7 +376,8 @@ same numbers.
    satisfies. Built something the specification does not describe? Either fix
    the specification or the change exceeded its scope.
 6. **Screenshots** for any user-visible web change. Where the repository stores
-   no pictures, they cover a native change too: one before and one after, or an
+   no pictures, they cover a native change too: one before, from a build of
+   `origin/main`, and one after, from the running app or its simulator, or an
    after alone for a new screen. Attach them to the conversation with the person
    who asked; if that isn't possible, describe the change in the pull request.
    There, skip the lines below on an after alone, an optional before, committing,
