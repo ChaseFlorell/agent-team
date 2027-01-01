@@ -373,7 +373,10 @@ same numbers.
 5. **PR body**: `Closes #<number>` on its own line, and the scenarios it
    satisfies. Built something the specification does not describe? Either fix
    the specification or the change exceeded its scope.
-6. **Screenshots** for any user-visible web change:
+6. **Screenshots** for any user-visible web change. Where the repository says
+   that it stores no pictures, commit none and redraw none, golden images and
+   board exports included: show one before and after where the change is
+   discussed, and skip the lines below on committing and on URLs.
    - captured from the real running app by a browser tool, not a mockup;
    - an after shot alone satisfies a change, new page or changed;
    - a before shot is optional. Take one, from a build of `origin/main` before

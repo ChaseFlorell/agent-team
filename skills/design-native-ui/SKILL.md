@@ -60,7 +60,8 @@ Penpot is the reference case; the same holds for any tool driven this way.
     (`group/name/variant`), matching the design-system page.
 - **Hand-off**: a view-mode link to each board plus an exported PNG of it.
   The builder reads the link; the PNG is the screenshot the build is
-  checked against.
+  checked against. Where the repository stores no pictures, send the PNG with
+  the hand-off and never commit it.
 
 ## Platform conventions
 
