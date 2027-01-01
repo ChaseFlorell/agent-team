@@ -30,6 +30,8 @@ accessibility semantics, and copy are `design-ux-flow`.
 - **Where boards live**: in the design tool the repo names, when it names one
   (its workflow guide says where designs live); otherwise as repo files,
   from the design-system page and the real themes. Never guess a tool.
+- Where the repository stores no pictures, commit a board's source, never a
+  picture of it; send the picture with the hand-off.
 - When the session offers a design tool or design-system connector, use it:
   read tokens and components from it and render boards in it.
 - Boards there use the project's tokens by name, never copied values, and
