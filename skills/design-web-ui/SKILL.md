@@ -29,6 +29,8 @@ The designer's.
 - **Where boards live**: in the design tool the repo names, when it names one
   (its workflow guide says where designs live); otherwise as repo files,
   from the design system and its real components. Never guess a tool.
+- Where the repository stores no pictures, commit a board's source, never a
+  picture of it; send the picture with the hand-off.
 - When the session offers a design tool or design-system connector, use it:
   read tokens and components from it and draw designs in it.
 - Designs there use the design system's tokens by name, never copied values,
@@ -53,8 +55,6 @@ Penpot is the reference case; the same holds for any tool driven this way.
   variants for each state and theme, flex or grid layout so designs resize
   as the build will, and slash naming (`group/name/variant`).
 - **Hand-off**: a view-mode link to each board plus an exported PNG of it.
-  Where the repository stores no pictures, send the PNG with the hand-off and
-  never commit it.
 
 ## Design
 

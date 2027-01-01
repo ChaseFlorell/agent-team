@@ -347,6 +347,8 @@ same numbers.
      (step 9).
 2. **Inspect** `git diff --check`, links, generated artifacts, and
    `git status`.
+   - **A repository that stores no pictures.** Where its instructions say so,
+     commit and redraw none: no screenshot, golden image, or board export.
 3. **Commit the last unit** — concise imperative message, no co-author
    trailer — pass the gate (step 1), and push. Never open a pull
    request from a branch behind `origin/main`.
@@ -373,10 +375,12 @@ same numbers.
 5. **PR body**: `Closes #<number>` on its own line, and the scenarios it
    satisfies. Built something the specification does not describe? Either fix
    the specification or the change exceeded its scope.
-6. **Screenshots** for any user-visible web change. Where the repository says
-   that it stores no pictures, commit none and redraw none, golden images and
-   board exports included: show one before and after where the change is
-   discussed, and skip the lines below on committing and on URLs.
+6. **Screenshots** for any user-visible web change. Where the repository stores
+   no pictures, they cover a native change too: one before and one after, or an
+   after alone for a new screen. Attach them to the conversation with the person
+   who asked; if that isn't possible, describe the change in the pull request.
+   There, skip the lines below on an after alone, an optional before, committing,
+   and URLs.
    - captured from the real running app by a browser tool, not a mockup;
    - an after shot alone satisfies a change, new page or changed;
    - a before shot is optional. Take one, from a build of `origin/main` before
