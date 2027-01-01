@@ -236,9 +236,10 @@ What this skill adds is how they ride in a change:
 
 - Specify in the same pull request as the code: a behaviour change adds or
   amends its scenario; a real architecture decision adds its ADR; a bug fix
-  that reveals a specification gap adds its lesson, and a process lesson
-  also updates the skill or convention that would have prevented it. All
-  mandatory; a fix that reveals nothing writes no lesson.
+  that reveals a specification gap adds its lesson. A process lesson records
+  what happened and stops: it must not add to or edit skills, conventions,
+  or agent rules. Any rule change needs the owner's explicit approval in an
+  issue. All mandatory; a fix that reveals nothing writes no lesson.
 - A genuinely ambiguous need goes through
   [`clarify-requirements`](../clarify-requirements/SKILL.md) before any of
   that is written.
@@ -352,9 +353,11 @@ same numbers.
 4. **Open the pull request** with a squash-ready title, then relabel the
    session `#<number> · PR #<pr> <short-description>`. Once the worktree is
    gone this label is the only record of which pull request the session owns.
-   - **Enable auto-merge** on the pull request, unless it is a draft, someone
-     asked to hold it, or the project reserves that step for a human — check
-     `AGENTS.md` and this skill's companion.
+   - **Enable auto-merge** on the pull request only once the repository has a
+     required pull-request check and the fresh-session review loop has
+     passed, unless it is a draft, someone asked to hold it, or the project
+     reserves that step for a human — check `AGENTS.md` and this skill's
+     companion. Until then, the owner merges.
    - **Never merge directly, bypass protections, or enqueue explicitly** — no
      plain or `--admin` merge, and no `enqueuePullRequest` or
      `mergePullRequest` mutation. Someone with the authority to merge does
