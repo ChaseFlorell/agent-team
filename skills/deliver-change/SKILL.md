@@ -89,8 +89,9 @@ advice.
 - **Milestone**: exactly one open milestone
   (`gh api repos/{owner}/{repo}/milestones --jq '.[].title'`). An issue carved
   out of a parent takes the parent's milestone.
-- **Labels**: every relevant one from `gh label list` — one type, and every
-  area and phase label the change matches. The project skill names the
+- **Labels**: every relevant one from `gh label list` — one type, every area
+  and phase label the change matches, and the kind (epic, story, task, or bug)
+  where the project sorts its issues by one. The project skill names the
   vocabulary.
 - **Verify** with `gh issue view <number> --json milestone,labels` before
   linking or picking the issue up. Missing either? Fix it before anything else.
@@ -110,7 +111,10 @@ label), not only prose. A link known at filing and left unset is lost.
   3. Which only relate (relates to)?
 
   Create the parent first, then the children, then wire every relation in the
-  same pass.
+  same pass. Splitting an issue that exists? It becomes the parent: where the
+  project sorts its issues by kind, turn it into a story, or an epic for a full
+  feature, before filing its children, with one task or bug for each pull
+  request.
 - **Verify** alongside milestone and labels:
   `gh api graphql -f query='{repository(owner:"<owner>",name:"<repo>"){issue(number:<n>){parent{number} subIssues(first:50){nodes{number}} blockedBy(first:20){nodes{number}}}}}'`.
 
@@ -373,8 +377,9 @@ same numbers.
      branch that falls `BEHIND` still needs a rebase and push before it can
      merge.
 5. **PR body**: `Closes #<number>` on its own line, and the scenarios it
-   satisfies. Built something the specification does not describe? Either fix
-   the specification or the change exceeded its scope.
+   satisfies. A pull request that does only part of an issue closes a child of
+   it, not the parent. Built something the specification does not describe?
+   Either fix the specification or the change exceeded its scope.
 6. **Screenshots** for any user-visible web change. Where the repository stores
    no pictures, they cover a native change too: one before, from a build of
    `origin/main`, and one after, from the running app or its simulator, or an
